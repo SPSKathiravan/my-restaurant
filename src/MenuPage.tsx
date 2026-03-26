@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 
-const LOGO_URL = "/kaka_grill_logo_transparent.png";
+const LOGO_URL = "/images/logo.png";
 
 /* ─── Menu Data ─── */
 const menuItems = [
@@ -13,7 +13,7 @@ const menuItems = [
     badge: "BEST SELLER",
     badgeColor: "#e63946",
     gradient: "linear-gradient(160deg, #c0392b 0%, #e67e22 100%)",
-    image: "/Chicken Skewer with Rice.png",
+    image: "/images/chicken-skewer.png",
   },
   {
     id: 2,
@@ -24,7 +24,7 @@ const menuItems = [
     badge: null,
     badgeColor: null,
     gradient: "linear-gradient(160deg, #92400e 0%, #d97706 100%)",
-    image: "/Chicken & Mutton kebab with Rice.png",
+    image: "/images/chicken-mutton-kebab.png",
   },
   {
     id: 3,
@@ -35,7 +35,7 @@ const menuItems = [
     badge: "POPULAR",
     badgeColor: "#e63946",
     gradient: "linear-gradient(160deg, #b45309 0%, #f59e0b 100%)",
-    image: "/Half Shawaya with Rice.png",
+    image: "/images/half-shawaya.png",
   },
   {
     id: 4,
@@ -46,7 +46,7 @@ const menuItems = [
     badge: null,
     badgeColor: null,
     gradient: "linear-gradient(160deg, #1c1c1c 0%, #3a3a3a 100%)",
-    image: "/Half AlFahm with Rice.png",
+    image: "/images/half-alfahm.png",
   },
   {
     id: 5,
@@ -57,7 +57,7 @@ const menuItems = [
     badge: "SPICY",
     badgeColor: "#e63946",
     gradient: "linear-gradient(160deg, #7f1d1d 0%, #b91c1c 100%)",
-    image: "/Half Chicken Madghoot.png",
+    image: "/images/chicken-madghoot.png",
   },
   {
     id: 6,
@@ -68,7 +68,7 @@ const menuItems = [
     badge: null,
     badgeColor: null,
     gradient: "linear-gradient(160deg, #292524 0%, #44403c 100%)",
-    image: "/Beef & Mutton chops with Rice.png",
+    image: "/images/beef-mutton-chops.png",
   },
   {
     id: 7,
@@ -79,7 +79,7 @@ const menuItems = [
     badge: null,
     badgeColor: null,
     gradient: "linear-gradient(160deg, #7c2d12 0%, #c2410c 100%)",
-    image: "/Half Beef Madghoot.png",
+    image: "/images/beef-madghoot.png",
   },
   {
     id: 8,
@@ -90,12 +90,11 @@ const menuItems = [
     badge: "PREMIUM",
     badgeColor: "#b45309",
     gradient: "linear-gradient(160deg, #78350f 0%, #d97706 100%)",
-    image: "/Mutton Waleema.png",
+    image: "/images/mutton-waleema.png",
   },
 ];
-
 /* ─── Card Component ─── */
-function MenuCard({ item, index }) {
+function MenuCard({ item, index }: { item: any; index: number }) {
   const [visible, setVisible] = useState(false);
   const [imgLoaded, setImgLoaded] = useState(false);
   const ref = useRef(null);
@@ -215,7 +214,7 @@ const WebIcon = () => (
 );
 
 /* ─── Animated RICE MENU letters ─── */
-function RiceMenuTitle({ heroIn }) {
+function RiceMenuTitle({ heroIn }: { heroIn: boolean }) {
   const letters = "RICE MENU".split("");
   return (
     <div style={{ display: "flex", flexDirection: "column", alignItems: "center", marginTop: 28 }}>
